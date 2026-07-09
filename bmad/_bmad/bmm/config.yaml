@@ -1,0 +1,8 @@
+user_skill_level: intermediate
+intent: validate
+input_files:
+  - planning-artifacts/project-context.md
+  - planning-artifacts/product-brief.md
+  - planning-artifacts/prd.md
+  - planning-artifacts/architecture.md
+output_file: planning-artifacts/validation-report.md
